@@ -1,0 +1,10 @@
+criteria:
+  - name: activation
+    anchors:
+      0: activated on a negative case or stayed silent on a positive case
+      1: activation matched the expectation
+  - name: quality
+    anchors:
+      0: wrong or missing parts
+      0.5: parts present but vague
+      1: complete and accurate

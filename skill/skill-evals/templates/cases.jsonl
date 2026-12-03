@@ -1,0 +1,3 @@
+{"id":"pos-1","kind":"positive","prompt":"a request the skill must handle","criteria":["activation"]}
+{"id":"neg-1","kind":"negative","prompt":"a near miss it must ignore","criteria":["activation"]}
+{"id":"q-1","kind":"quality","prompt":"a request where output quality matters","criteria":["activation","quality"]}
