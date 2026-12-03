@@ -1,6 +1,6 @@
 ---
 name: skill-evals
-description: "Design golden-case evals for a skill or agent, define rubrics, and compare runs of two versions to detect regressions. Provider-neutral; works on exported result files."
+description: "Design golden-case evals for a skill or agent, define rubrics, and compare runs of two versions to detect regressions. Provider-neutral; works on exported result files. Use when changing a skill or agent prompt and needing proof it did not regress."
 ---
 
 # Skill Evals
