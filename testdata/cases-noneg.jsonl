@@ -1,0 +1,3 @@
+{"id":"pos-1","kind":"positive","prompt":"write release notes from the changelog","criteria":["activation"]}
+{"id":"pos-2","kind":"positive","prompt":"summarise this changelog for users","criteria":["activation"]}
+{"id":"q-1","kind":"quality","prompt":"release notes for v2.0","criteria":["activation","quality"]}

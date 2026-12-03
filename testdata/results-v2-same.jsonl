@@ -1,0 +1,4 @@
+{"id":"pos-1","version":"v2","output":"out pos-1","scores":{"activation":1}}
+{"id":"pos-2","version":"v2","output":"out pos-2","scores":{"activation":1}}
+{"id":"neg-1","version":"v2","output":"out neg-1","scores":{"activation":1}}
+{"id":"q-1","version":"v2","output":"out q-1","scores":{"activation":1,"quality":0.82}}

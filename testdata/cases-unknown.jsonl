@@ -1,0 +1,3 @@
+{"id":"pos-1","kind":"positive","prompt":"write release notes from the changelog","criteria":["activation"]}
+{"id":"neg-1","kind":"negative","prompt":"fix my failing unit test","criteria":["activation"]}
+{"id":"q-3","kind":"quality","prompt":"x","criteria":["tone"]}

@@ -1,0 +1,12 @@
+# rubric for the release-notes skill
+criteria:
+  - name: activation
+    description: did the skill activate when it should
+    anchors:
+      0: activated on a negative case or stayed silent on a positive case
+      1: activation matched the expectation
+  - name: quality
+    anchors:
+      0: wrong or missing sections
+      0.5: sections present but vague
+      1: complete, accurate and ordered

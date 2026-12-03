@@ -1,0 +1,7 @@
+criteria:
+  - name: activation
+    anchors:
+      0: wrong
+      1: right
+  - name: quality
+    description: overall quality
