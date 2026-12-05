@@ -1,6 +1,8 @@
 ---
 name: skill-evals
 description: "Design golden-case evals for a skill or agent, define rubrics, and compare runs of two versions to detect regressions. Provider-neutral; works on exported result files. Use when changing a skill or agent prompt and needing proof it did not regress."
+metadata:
+  version: "1.0.0"
 ---
 
 # Skill Evals
@@ -12,6 +14,14 @@ A skill without evals regresses silently. Keep a small set of golden cases, scor
 - "How do I know my new skill version is not worse?"
 - "Write test cases for this skill."
 - "Compare the results of v1 and v2."
+
+## When NOT to use
+
+- Judging the path an agent took (tool calls, loops, policy violations): use agent-trajectory-evals.
+- Calibrating an LLM judge against human labels: use llm-judge-calibration before trusting its scores.
+- Running the model or the agent to produce results: the skill works on exported result files and never calls a provider.
+- A skill that does not trigger at all: fix activation first with skill-trigger-writer.
+- Load, latency or cost benchmarks: use llm-finops for spend and your own load tooling for latency.
 
 ## Flow
 
